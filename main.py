@@ -4,8 +4,8 @@ import os
 
 ENTRY = (
     "In my defense, that gust flipped me over the curb puddle outside your "
-    "9 a.m. meeting, and I simply chose early retirement over arriving "
-    "as a windsock with commitment issues."
+    "9 a.m. meeting, and I chose early retirement rather than arrive "
+    "inside-out like a windsock with commitment issues."
 )
 
 
