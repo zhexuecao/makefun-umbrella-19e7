@@ -6,7 +6,7 @@
 
 One sentence (≤200 characters): the excuse an umbrella gives after breaking in a downpour — shameless, specific, and almost reasonable, with a gust, a curb puddle, a 9 a.m. meeting, and a closing punchline.
 
-> In my defense, that gust hit us right over the puddle outside your 9 a.m. meeting, and I simply chose early retirement over arriving as a windsock with commitment issues.
+> In my defense, that gust flipped me over the curb puddle outside your 9 a.m. meeting, and I simply chose early retirement over arriving as a windsock with commitment issues.
 
 Drafts, self-review, and revision notes are in [DRAFTS.md](DRAFTS.md).
 
